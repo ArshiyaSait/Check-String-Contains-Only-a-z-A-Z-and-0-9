@@ -1,0 +1,1 @@
+# Check-String-Contains-Only-a-z-A-Z-and-0-9
